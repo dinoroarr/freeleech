@@ -3,7 +3,7 @@
 
 A list of torrent trackers and their freeleech status.
 
-This list is automatically generated, updated every hour, last updated at Wed, 16 Dec 2026 15:49:25 GMT (UTC).
+This list is automatically generated, updated every hour, last updated at Wed, 16 Dec 2026 22:55:11 GMT (UTC).
 
 | Tracker | Currently Freelech? | When Freelech? | Min. Seeding Time |
 |---------|---------------------|----------------|-------------------|
