@@ -3,12 +3,12 @@
 
 A list of torrent trackers and their freeleech status.
 
-This list is automatically generated, updated every hour, last updated at Fri, 01 Jan 2027 21:58:51 GMT (UTC).
+This list is automatically generated, updated every hour, last updated at Sat, 02 Jan 2027 02:33:57 GMT (UTC).
 
 | Tracker | Currently Freelech? | When Freelech? | Min. Seeding Time |
 |---------|---------------------|----------------|-------------------|
-| [CrypticHaven Comedy Club](https://cryptichaven.org) | ✅ Yes | Every Start of the Month for 24 Hours | 14 days |
-| [RocketHD](https://rocket-hd.cc) | ❌ No | Every Weekend; Saturday 00:00 - Sunday 23:59 UTC | 7 days |
+| [CrypticHaven Comedy Club](https://cryptichaven.org) | ❌ No | Every Start of the Month for 24 Hours | 14 days |
+| [RocketHD](https://rocket-hd.cc) | ✅ Yes | Every Weekend; Saturday 00:00 - Sunday 23:59 UTC | 7 days |
 
 ## Notes
 
